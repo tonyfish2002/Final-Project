@@ -41,7 +41,7 @@ or
 ``` bash
 make report-mac-linux
 ```
-<br>
+## Other
 
 To generate the report (final_project.html) without docker, run
 
