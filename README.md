@@ -28,7 +28,7 @@ or for Mac or Linux OS:
 docker run -v "/$$(pwd)/report"://home/rstudio/project/report project_image
 ```
 
-## Automated report build **Ideal**
+## Automated report build (Ideal)
 
 To generate the report without manually building the image, run:
 
