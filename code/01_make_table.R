@@ -1,5 +1,5 @@
-library(lme4)
 library(gtsummary)
+library(broom.helpers)
 
 here::i_am('code/01_make_table.R')
 
