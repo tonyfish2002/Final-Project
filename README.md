@@ -8,7 +8,7 @@ Made with R 4.6.2
 
 This repository contains a Dockerfile, which can be used to build an image and run a container locally. Running a container will build the report (final_report.html) and place it in the report/ directory.
 
-To build the image locally, go to Git Bash (Windows), Terminal (Mac), or an equivalent. Then move to the project directory and run
+To build the image locally, go to Git Bash (Windows), Terminal (Mac), or an equivalent. Make sure you have Docker Desktop installed and running. Then move to the project directory and run
 
 ``` bash
 docker build -t project_image . 
