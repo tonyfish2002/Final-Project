@@ -4,6 +4,20 @@ All code used to generate the clean data set and outputs of the final report is 
 
 Made with R 4.6.2
 
+## Automated report build (Ideal)
+
+To generate the report without manually building the image, run (with Docker Desktop running):
+
+``` bash
+make report-windows
+```
+
+or
+
+``` bash
+make report-mac-linux
+```
+
 ## Docker
 
 This repository contains a Dockerfile, which can be used to build an image and run a container locally. Running a container will build the report (final_report.html) and place it in the report/ directory.
@@ -26,20 +40,6 @@ or for Mac or Linux OS:
 
 ``` bash
 docker run -v "/$$(pwd)/report"://home/rstudio/project/report project_image
-```
-
-## Automated report build (Ideal)
-
-To generate the report without manually building the image, run:
-
-``` bash
-make report-windows
-```
-
-or
-
-``` bash
-make report-mac-linux
 ```
 ## Other
 
